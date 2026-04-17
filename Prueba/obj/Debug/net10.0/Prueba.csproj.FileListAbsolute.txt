@@ -1,0 +1,14 @@
+C:\Users\user\Documents\Hospital_Tarea\Prueba\bin\Debug\net10.0\Prueba.exe
+C:\Users\user\Documents\Hospital_Tarea\Prueba\bin\Debug\net10.0\Prueba.deps.json
+C:\Users\user\Documents\Hospital_Tarea\Prueba\bin\Debug\net10.0\Prueba.runtimeconfig.json
+C:\Users\user\Documents\Hospital_Tarea\Prueba\bin\Debug\net10.0\Prueba.dll
+C:\Users\user\Documents\Hospital_Tarea\Prueba\bin\Debug\net10.0\Prueba.pdb
+C:\Users\user\Documents\Hospital_Tarea\Prueba\obj\Debug\net10.0\Prueba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\Hospital_Tarea\Prueba\obj\Debug\net10.0\Prueba.AssemblyInfoInputs.cache
+C:\Users\user\Documents\Hospital_Tarea\Prueba\obj\Debug\net10.0\Prueba.AssemblyInfo.cs
+C:\Users\user\Documents\Hospital_Tarea\Prueba\obj\Debug\net10.0\Prueba.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\Hospital_Tarea\Prueba\obj\Debug\net10.0\Prueba.dll
+C:\Users\user\Documents\Hospital_Tarea\Prueba\obj\Debug\net10.0\refint\Prueba.dll
+C:\Users\user\Documents\Hospital_Tarea\Prueba\obj\Debug\net10.0\Prueba.pdb
+C:\Users\user\Documents\Hospital_Tarea\Prueba\obj\Debug\net10.0\Prueba.genruntimeconfig.cache
+C:\Users\user\Documents\Hospital_Tarea\Prueba\obj\Debug\net10.0\ref\Prueba.dll
